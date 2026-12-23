@@ -59,3 +59,4 @@ jobs:
           name: unsigned-cell-use-demo
           path: .build/cell-use-demo-unsigned.ipa
           if-no-files-found: error
+# Enable workflow registration on fork
